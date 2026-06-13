@@ -7,8 +7,7 @@ Analyzed county-level **Greenhouse Gas (GHG) emissions** across the United State
 
 ## Dashboard Preview
 
-![USA Emission Breakdown Dashboard](dashboard_1.png)
-![Top 10 County Emission Chart](dashboard_2.png)
+![USA Emission Breakdown Dashboard](dashboard.png)
 
 ---
 
@@ -18,6 +17,7 @@ Analyzed county-level **Greenhouse Gas (GHG) emissions** across the United State
 |---|---|
 | **Databricks (Free Edition)** | Data ingestion, SQL querying, Dashboard |
 | **Databricks SQL Editor** | Writing and running all queries |
+| **Databricks Genie (AI Assistant)** | Used to generate and optimize advanced SQL queries using natural language |
 | **Databricks Dashboards** | Map, donut chart, bar chart, scatter plot |
 | **CSV (EPA 2023)** | Source dataset |
 
@@ -97,11 +97,12 @@ LIMIT 10
 1. Download `Emissions_Data_2023.csv`
 2. Upload to Databricks (Free Edition) via **Data Ingestion**
 3. Run queries from `queries.sql` in the **SQL Editor**
-4. Build dashboard using **Databricks Dashboards**
+4. Use **Databricks Genie (AI Assistant)** to generate or refine advanced queries using natural language prompts
+5. Build dashboard using **Databricks Dashboards**
 
 ---
 
 ## Author
 **Somya Kala**
 - 📎 [GitHub](https://github.com/SOMYAKALA13)
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-profile)
+- 💼 [LinkedIn](https://www.linkedin.com/in/somya-kala-235b99220/)
