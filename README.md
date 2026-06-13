@@ -7,7 +7,8 @@ Analyzed county-level **Greenhouse Gas (GHG) emissions** across the United State
 
 ## Dashboard Preview
 
-![USA Emission Breakdown Dashboard](dashboard.png)
+<img width="1672" height="727" alt="Screenshot 2026-06-13 164429" src="https://github.com/user-attachments/assets/ed4f43d3-0c0f-4016-b0b9-cfb9d9ae9cd3" />
+
 
 ---
 
